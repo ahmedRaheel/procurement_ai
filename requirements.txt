@@ -1,0 +1,9 @@
+fastapi
+langchain
+langchain_core
+langchain_ollama
+pydantic
+uvicorn[standard]
+numpy
+pandas
+scikit-learn
