@@ -28,7 +28,7 @@ class LangChainProcurementAgent:
                     "error": "Product not found"
                 }
         model = ChatOllama(
-                model="qwen2.5:0.5b",
+                model="qwen3:0.6b",
                 base_url="http://localhost:11434/",
                 temperature=0,
                 num_ctx=8192,
